@@ -5,7 +5,7 @@ metadata:
   namespace: php-demo
 
 spec:
-  type: NodePort
+  type: LoadBalancer
 
   selector:
     app: php-app
@@ -14,4 +14,3 @@ spec:
     - protocol: TCP
       port: 80
       targetPort: 80
-      nodePort: 30080
